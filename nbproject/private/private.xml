@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/DatosInvalidosException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/DataAccessException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Controlador/EstadoDAO.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/Trabajador.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Controlador/TicketDAO.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/Ticket.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Controlador/CategoriaDAO.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/Categoria.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/TicketReabiertoException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/Tecnico.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/PasswordDebeCambiarseException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/TicketNoDisponibleException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/EstadoTicket.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/Estado.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/Administrador.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/proyectofinal/ProyectoFinal.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/UsuarioException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Controlador/UsuarioDAO.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/TicketException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/util/ManejadorExcepcionesGlobal.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/UsuarioNoAutorizadoException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/DatabaseException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Controlador/ConexionBD.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/UsuarioBloqueadoException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/SistemaException.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/util/Logger.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Modelo/Usuario.java</file>
+            <file>file:/C:/Users/prile/Documents/NetBeansProjects/ProyectoFinal/src/Excepciones/TecnicoSaturadoException.java</file>
+        </group>
+    </open-files>
+</project-private>
